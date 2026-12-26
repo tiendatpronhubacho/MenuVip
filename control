@@ -1,0 +1,9 @@
+Package: com.mona.apple
+Name: stark
+Version: 5.4.7
+Architecture: iphoneos-arm
+Description: 
+Maintainer: monaios
+Author: mona
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
