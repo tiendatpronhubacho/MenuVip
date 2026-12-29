@@ -1,0 +1,8 @@
+Package: com.ffvn.menuob56
+Name: FF VN OB56 Menu
+Depends: mobilesubstrate
+Version: 3.0.0-ob56
+Architecture: iphoneos-arm
+Description: ImGui menu cho Free Fire VN 1.135.1 (OB56) - aimbot / ESP / misc
+Maintainer: FFVN
+Author: FFVN
