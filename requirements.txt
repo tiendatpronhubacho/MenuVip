@@ -1,0 +1,4 @@
+# Khong can thu vien ngoai.
+# tools/check_offsets.py + verify.py chi dung thu vien chuan cua Python 3 (stdlib).
+# Cach chay:
+#   python3 tools/check_offsets.py /duong/dan/dump.cs
