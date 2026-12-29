@@ -1,0 +1,539 @@
+{
+  "target": "Free Fire VN 1.135.1 (OB56)",
+  "bundle": "com.garena.ffvn",
+  "binary": "UnityFramework",
+  "dump": "dump.cs / script.json cua 1.135.1 (Il2CppDumper)",
+  "source_base": "Srouce-dylib-free-main (OB cu, offset global cu)",
+  "note": "Moi offset duoc doi chieu voi dump.cs 1.135.1 bang tools/check_offsets.py. Cot 'old' la offset trong source goc, 'new' la offset 1.135.1. | Them 'monite_aliases': ten offset trong source Monite/migul -> RVA 1.135.1 (de tai su dung neu port Monite).",
+  "symbols": [
+    {
+      "name": "GetHp",
+      "old": "0x54A4CA4",
+      "new": "0x5B8FB50",
+      "class": "Player",
+      "method": "get_CurHP"
+    },
+    {
+      "name": "Curent_Match",
+      "old": "0x5997610",
+      "new": "0x5DB3C60",
+      "class": "GameFacade",
+      "method": "CurrentMatch"
+    },
+    {
+      "name": "GetLocalPlayer",
+      "old": "0x304E1A4",
+      "new": "0x5DB40F4",
+      "class": "GameFacade",
+      "method": "CurrentLocalPlayer"
+    },
+    {
+      "name": "GetHeadPositions",
+      "old": "0x54C43D4",
+      "new": "0x5BB1A48",
+      "class": "Player",
+      "method": "GetHeadTF"
+    },
+    {
+      "name": "get_position",
+      "old": "0x929B730",
+      "new": "0x8D99E30",
+      "class": "Transform",
+      "method": "get_position"
+    },
+    {
+      "name": "Component_GetTransform",
+      "old": "0x9289418",
+      "new": "0x8D8A914",
+      "class": "Component",
+      "method": "get_transform"
+    },
+    {
+      "name": "get_camera",
+      "old": "0x922F64C",
+      "new": "0x8D343AC",
+      "class": "Camera",
+      "method": "get_main"
+    },
+    {
+      "name": "WorldToViewpoint",
+      "old": "0x922EFCC",
+      "new": "0x8D339B8",
+      "class": "Camera",
+      "method": "WorldToViewportPoint"
+    },
+    {
+      "name": "get_isVisible",
+      "old": "0x543737C",
+      "new": "0x5DE35E0",
+      "class": "AttackableEntity",
+      "method": "IsVisible"
+    },
+    {
+      "name": "get_isLocalTeam",
+      "old": "0x5450FE4",
+      "new": "0x5DB497C",
+      "class": "GameFacade",
+      "method": "IsLocalTeammate"
+    },
+    {
+      "name": "get_IsDieing",
+      "old": "0x5418A3C",
+      "new": "0x5AFF090",
+      "class": "Player",
+      "method": "get_IsDieing"
+    },
+    {
+      "name": "get_MaxHP",
+      "old": "0x54A4DB4",
+      "new": "0x5AF1864",
+      "class": "Player",
+      "method": "get_MaxHP"
+    },
+    {
+      "name": "get_IsGod",
+      "old": "0xFAC (field)",
+      "new": "0x5AD7038",
+      "class": "Player",
+      "method": "get_IsGod"
+    },
+    {
+      "name": "GetForward",
+      "old": "0x929C128",
+      "new": "0x8D9A750",
+      "class": "Transform",
+      "method": "get_forward"
+    },
+    {
+      "name": "set_aim",
+      "old": "0x5433004",
+      "new": "0x5B180F8",
+      "class": "Player",
+      "method": "SetAimRotation"
+    },
+    {
+      "name": "get_IsSighting",
+      "old": "0x5425F84",
+      "new": "0x5B0B1D4",
+      "class": "Player",
+      "method": "get_IsSighting"
+    },
+    {
+      "name": "get_IsFiring",
+      "old": "0x541B560",
+      "new": "0x5B011A8",
+      "class": "Player",
+      "method": "IsFiring"
+    },
+    {
+      "name": "name",
+      "old": "0x542D3A4",
+      "new": "0x5B1180C",
+      "class": "Player",
+      "method": "get_NickName"
+    },
+    {
+      "name": "get_gameObject",
+      "old": "0x9289468",
+      "new": "0x8D8A964",
+      "class": "Component",
+      "method": "get_gameObject"
+    },
+    {
+      "name": "GetWeaponOnHand1",
+      "old": "0x542CBD4",
+      "new": "0x5AF55B0",
+      "class": "Player",
+      "method": "GetWeaponOnHand"
+    },
+    {
+      "name": "Transform_INTERNAL_GetPosition",
+      "old": "0x929B794",
+      "new": "0x8D99E30",
+      "class": "Transform",
+      "method": "get_position"
+    },
+    {
+      "name": "Transform_INTERNAL_SetPosition",
+      "old": "0x929B86C",
+      "new": "0x8D99EF8",
+      "class": "Transform",
+      "method": "set_position"
+    },
+    {
+      "name": "Transform_INTERNAL_SetRotation",
+      "old": "0x929BBD0",
+      "new": "0x8D9A1F8",
+      "class": "Transform",
+      "method": "set_rotation"
+    },
+    {
+      "name": "Player_GetHeadCollider",
+      "old": "0x54310FC",
+      "new": "0x5B160C0",
+      "class": "Player",
+      "method": "get_HeadCollider"
+    },
+    {
+      "name": "Physics_Raycast",
+      "old": "0x605C004",
+      "new": "0x695BD90",
+      "class": "NCDPPPKFHHO",
+      "method": "MOPLNHJHDOH"
+    },
+    {
+      "name": "_newHipMods",
+      "old": "0x54C4584",
+      "new": "0x5BB1BF8",
+      "class": "Player",
+      "method": "GetHipTF"
+    },
+    {
+      "name": "_GetLeftAnkleTF",
+      "old": "0x54C49D4",
+      "new": "0x5BB2040",
+      "class": "Player",
+      "method": "GetLeftAnkleTF"
+    },
+    {
+      "name": "_GetRightAnkleTF",
+      "old": "0x54C4AE0",
+      "new": "0x5BB214C",
+      "class": "Player",
+      "method": "GetRightAnkleTF"
+    },
+    {
+      "name": "_GetLeftToeTF",
+      "old": "0x54C4BEC",
+      "new": "0x5BB2258",
+      "class": "Player",
+      "method": "GetLeftToeTF"
+    },
+    {
+      "name": "_GetRightToeTF",
+      "old": "0x54C4CF8",
+      "new": "0x5BB2370",
+      "class": "Player",
+      "method": "GetRightToeTF"
+    },
+    {
+      "name": "_getLeftHandTF",
+      "old": "0x54320D8",
+      "new": "0x5B17090",
+      "class": "Player",
+      "method": "get_LeftHandTF"
+    },
+    {
+      "name": "_getRightHandTF",
+      "old": "0x54321DC",
+      "new": "0x5B17194",
+      "class": "Player",
+      "method": "get_RightHandTF"
+    },
+    {
+      "name": "_getLeftForeArmTF",
+      "old": "0x54322E0",
+      "new": "0x5B17298",
+      "class": "Player",
+      "method": "get_LeftForeArmTF"
+    },
+    {
+      "name": "_getRightForeArmTF",
+      "old": "0x54323E4",
+      "new": "0x5B1739C",
+      "class": "Player",
+      "method": "get_RightForeArmTF"
+    }
+  ],
+  "fields": [
+    {
+      "name": "Player.MainCameraTransform",
+      "old": "0x388",
+      "new": "0x460",
+      "type": "Transform"
+    },
+    {
+      "name": "HGLGCJPLLHH.MIFJEJHFJHE",
+      "old": "0x148",
+      "new": "0x148",
+      "type": "Dictionary<byte, Player>"
+    },
+    {
+      "name": "HGLGCJPLLHH.HLHCOMMNLML",
+      "old": "-",
+      "new": "0x158",
+      "type": "List<Player>"
+    },
+    {
+      "name": "HGLGCJPLLHH.ALHEBBHGDNM",
+      "old": "-",
+      "new": "0x160",
+      "type": "List<Player>"
+    }
+  ],
+  "signature_changes": [
+    "Player::SetAimRotation(Quaternion, bool = true) - them tham so bool true khi goi set_aim",
+    "Player::get_IsDieing -> Player::IsFiring (ten mang doi, van la instance bool ())",
+    "Player::get_CurHP dung cho GetHp, Player::get_MaxHP cho get_MaxHP",
+    "Transform::get_position tra Vector3 theo gia tri (khong con kieu out parameter)",
+    "Match (HGLGCJPLLHH): field 0x148 gio la Dictionary<byte, Player>, them 2 List<Player> 0x158/0x160 -> gom ca 3 nguon, loc trung",
+    "Player::IsVisible nam o class cha AttackableEntity (0x5DE35E0)",
+    "IsLocalTeam -> GameFacade::IsLocalTeammate(Player) (static, 1 tham so)",
+    "WorldToViewpoint -> Camera::WorldToViewportPoint(Vector3, MonoOrStereoscopicEye)",
+    "IsGod: doc field 0xFAC (khong con la bool) -> goi Player::get_IsGod()"
+  ],
+  "monite_aliases": [
+    {
+      "name": "get_main",
+      "class": "Camera",
+      "method": "get_main",
+      "new": "0x8D343AC"
+    },
+    {
+      "name": "get_transform",
+      "class": "Component",
+      "method": "get_transform",
+      "new": "0x8D8A914"
+    },
+    {
+      "name": "WorldToViewpoint",
+      "class": "Camera",
+      "method": "WorldToViewportPoint",
+      "new": "0x8D339B8"
+    },
+    {
+      "name": "get_position",
+      "class": "Transform",
+      "method": "get_position",
+      "new": "0x8D99E30"
+    },
+    {
+      "name": "Local",
+      "class": "Player",
+      "method": "get_NickName",
+      "new": "0x5B1180C"
+    },
+    {
+      "name": "get_HP",
+      "class": "Player",
+      "method": "get_CurHP",
+      "new": "0x5B8FB50"
+    },
+    {
+      "name": "get_maxHP",
+      "class": "Player",
+      "method": "get_MaxHP",
+      "new": "0x5AF1864"
+    },
+    {
+      "name": "get_IsDieing",
+      "class": "Player",
+      "method": "get_IsDieing",
+      "new": "0x5AFF090"
+    },
+    {
+      "name": "get_IsVisible",
+      "class": "AttackableEntity",
+      "method": "IsVisible",
+      "new": "0x5DE35E0"
+    },
+    {
+      "name": "GetLocalPlayer",
+      "class": "GameFacade",
+      "method": "CurrentLocalPlayer",
+      "new": "0x5DB40F4"
+    },
+    {
+      "name": "get_CurrentLocalPlayer",
+      "class": "GameFacade",
+      "method": "CurrentLocalPlayer",
+      "new": "0x5DB40F4"
+    },
+    {
+      "name": "CurrentMatch",
+      "class": "GameFacade",
+      "method": "CurrentMatch",
+      "new": "0x5DB3C60"
+    },
+    {
+      "name": "Camera_main",
+      "class": "Camera",
+      "method": "get_main",
+      "new": "0x8D343AC"
+    },
+    {
+      "name": "GetRotation",
+      "class": "Transform",
+      "method": "get_rotation",
+      "new": "0x8D9A120"
+    },
+    {
+      "name": "get_isLocalTeam",
+      "class": "GameFacade",
+      "method": "IsLocalTeammate",
+      "new": "0x5DB497C"
+    },
+    {
+      "name": "get_IsSighting",
+      "class": "Player",
+      "method": "get_IsSighting",
+      "new": "0x5B0B1D4"
+    },
+    {
+      "name": "get_IsFiring",
+      "class": "Player",
+      "method": "IsFiring",
+      "new": "0x5B011A8"
+    },
+    {
+      "name": "WorldToScreenPoint",
+      "class": "Camera",
+      "method": "WorldToScreenPoint",
+      "new": "0x8D338B8"
+    },
+    {
+      "name": "GetHeadPositions",
+      "class": "Player",
+      "method": "GetHeadTF",
+      "new": "0x5BB1A48"
+    },
+    {
+      "name": "Component_GetTransform",
+      "class": "Component",
+      "method": "get_transform",
+      "new": "0x8D8A914"
+    },
+    {
+      "name": "GetForward",
+      "class": "Transform",
+      "method": "get_forward",
+      "new": "0x8D9A750"
+    },
+    {
+      "name": "Player_GetHeadCollider",
+      "class": "Player",
+      "method": "get_HeadCollider",
+      "new": "0x5B160C0"
+    },
+    {
+      "name": "Transform_GetPosition",
+      "class": "Transform",
+      "method": "get_position",
+      "new": "0x8D99E30"
+    },
+    {
+      "name": "Physics_Raycast",
+      "class": "NCDPPPKFHHO",
+      "method": "MOPLNHJHDOH",
+      "new": "0x695BD90"
+    },
+    {
+      "name": "set_aim",
+      "class": "Player",
+      "method": "SetAimRotation",
+      "new": "0x5B180F8"
+    },
+    {
+      "name": "HipPosition",
+      "class": "Player",
+      "method": "GetHipTF",
+      "new": "0x5BB1BF8"
+    },
+    {
+      "name": "HeadPosition",
+      "class": "Player",
+      "method": "GetHeadTF",
+      "new": "0x5BB1A48"
+    },
+    {
+      "name": "LeftAnklePosition",
+      "class": "Player",
+      "method": "GetLeftAnkleTF",
+      "new": "0x5BB2040"
+    },
+    {
+      "name": "RightAnklePosition",
+      "class": "Player",
+      "method": "GetRightAnkleTF",
+      "new": "0x5BB214C"
+    },
+    {
+      "name": "LeftToePosition",
+      "class": "Player",
+      "method": "GetLeftToeTF",
+      "new": "0x5BB2258"
+    },
+    {
+      "name": "RightToePosition",
+      "class": "Player",
+      "method": "GetRightToeTF",
+      "new": "0x5BB2370"
+    },
+    {
+      "name": "LeftHandPosition",
+      "class": "Player",
+      "method": "get_LeftHandTF",
+      "new": "0x5B17090"
+    },
+    {
+      "name": "RightHandPosition",
+      "class": "Player",
+      "method": "get_RightHandTF",
+      "new": "0x5B17194"
+    },
+    {
+      "name": "RightForeArmPosition",
+      "class": "Player",
+      "method": "get_RightForeArmTF",
+      "new": "0x5B1739C"
+    },
+    {
+      "name": "LeftForeArmPosition",
+      "class": "Player",
+      "method": "get_LeftForeArmTF",
+      "new": "0x5B17298"
+    },
+    {
+      "name": "Transform_INTERNAL_SetPosition",
+      "class": "Transform",
+      "method": "set_position",
+      "new": "0x8D99EF8"
+    },
+    {
+      "name": "get_IsWalking",
+      "class": "Player",
+      "method": "get_IsWalking",
+      "new": "0x5B1C618"
+    },
+    {
+      "name": "get_IsCrouching",
+      "class": "Player",
+      "method": "IsCrouching",
+      "new": "0x5AF37E4"
+    },
+    {
+      "name": "get_InPhysicFreeze",
+      "class": "Player",
+      "method": "get_InPhysicFreeze",
+      "new": "0x5B19BAC"
+    },
+    {
+      "name": "IsInVehicle",
+      "class": "Player",
+      "method": "IsInVehicle",
+      "new": "0x5AFF358"
+    },
+    {
+      "name": "IsFalling",
+      "class": "Player",
+      "method": "IsFalling",
+      "new": "0x5BB473C"
+    },
+    {
+      "name": "get_IsGod",
+      "class": "Player",
+      "method": "get_IsGod",
+      "new": "0x5AD7038"
+    }
+  ]
+}
